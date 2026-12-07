@@ -1,0 +1,12 @@
+{
+ "theme": "dark",
+ "lang": "ru",
+ "scale": 90,
+ "macro_key": "F12",
+ "macro_when": "end",
+ "glass": true,
+ "arena_fights": 1,
+ "tg_greet": false,
+ "tray": true,
+ "game_window": "hide"
+}

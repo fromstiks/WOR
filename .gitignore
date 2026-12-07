@@ -1,0 +1,11 @@
+﻿# Секреты и локальные данные — не в репозиторий
+telegram.json
+logs/
+shots/
+cache/
+ocr_unsure/
+__pycache__/
+*.pyc
+*.bak
+*.bak_*
+*.log

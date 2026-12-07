@@ -1,0 +1,20 @@
+{
+ "Stix": "full",
+ "_fights": {
+  "Stix": 1
+ },
+ "_logmark": {
+  "file": "wor_20261130.log",
+  "line": 1708
+ },
+ "_ax": {
+  "n": 20,
+  "sel": [
+   "Stix",
+   "Chapalax",
+   "Facebook"
+  ]
+ },
+ "Chapalax": "full",
+ "Facebook": "full"
+}
